@@ -1,0 +1,1 @@
+p-value <= 0.05 -> reject H0. Data is likely NOT MCAR.

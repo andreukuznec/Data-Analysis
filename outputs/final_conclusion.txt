@@ -1,0 +1,7 @@
+Little's MCAR test p-value: 0
+p-value <= 0.05 -> reject H0. Data is likely NOT MCAR.
+Remaining missing values after PMM: 276
+Remaining missing values after RF: 276
+PMM and RF were both applied for comparison.
+PMM preserves the distribution of continuous variables well.
+RF can be useful when nonlinear relationships are expected.
